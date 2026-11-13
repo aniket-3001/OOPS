@@ -1,0 +1,10 @@
+Messages produced by javac for the exception-related rules in the notes (each checked with a one-class test):
+catch variable reused in a nested catch        -> variable e is already defined in method f()
+statement between try and catch                -> 'try' without 'catch', 'finally' or resource declarations
+catch Exception before NullPointerException    -> exception NullPointerException has already been caught
+new FileReader("a") without handling           -> unreported exception FileNotFoundException; must be caught or declared to be thrown
+override adds a checked exception              -> f() in C cannot override f() in P
+override adds an unchecked exception           -> compiles
+override drops the checked exception           -> compiles
+catching a checked exception never thrown      -> exception IOException is never thrown in body of corresponding try statement
+throw new Exception() without declaring        -> unreported exception Exception; must be caught or declared to be thrown

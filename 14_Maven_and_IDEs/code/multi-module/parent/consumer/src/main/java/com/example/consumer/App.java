@@ -1,0 +1,1 @@
+package com.example.consumer; import com.example.api.TaskService; public class App { public static void main(String[] a){ TaskService t = () -> "hello from a lambda TaskService"; System.out.println(t.hello()); } }

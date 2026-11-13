@@ -1,0 +1,8 @@
+// Each snippet below is a COMPILE ERROR (checked with javac). They are kept as text so the folder still builds.
+class R1<T> { void f() { T t = new T(); } }                                      // (2) cannot instantiate a type variable
+class R2<T> { void f() { T[] a = new T[10]; } }                                  // (6) generic array creation
+class R3<T> { void f(java.util.List<T> l) { if (l instanceof java.util.ArrayList<Integer>) {} } }   // (3) instanceof with parameterized type
+class R4<T> { private static T field; }                                          // (4) static field of type T
+class R5 { java.util.List<int> l; }                                              // (1) primitive type argument
+class R6 { java.util.List<Object> l = new java.util.ArrayList<Integer>(); }      // (5) no subtyping: List<Integer> is not a List<Object>
+class R7 { static double sum(java.util.List<T extends Number> l) { return 0; } } // T must be declared before it is used
